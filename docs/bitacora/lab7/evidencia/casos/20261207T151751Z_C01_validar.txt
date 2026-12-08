@@ -1,0 +1,15 @@
+== Caso C01 ★ · Black Friday: más sesiones no es más rendimiento (cola de CPU y línea base)
+>> 6.1/C01_pool-black-friday/validar.sql  ->  salidas/C01_validar.txt
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF FEEDBACK OFF
+
+RESULTADO
+--------------------------------------------------------------------------------------------------------------
+OK    Con 2 sesiones se atiende lo mismo que con 8: 8 frente a 7.9 llamadas/s
+OK    La latencia p95 baja de 1356 ms a 274 ms (menos cola)
+OK    Línea base del panel registrada en T6.LINEA_BASE (caso C01)
+   evidencia: docs/bitacora/lab7/evidencia/casos/20261207T152002Z_C01_validar.txt

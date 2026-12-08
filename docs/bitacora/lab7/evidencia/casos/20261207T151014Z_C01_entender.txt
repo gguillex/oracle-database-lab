@@ -1,0 +1,19 @@
+== Caso C01 ★ · Black Friday: más sesiones no es más rendimiento (cola de CPU y línea base)
+>> 6.1/C01_pool-black-friday/entender.sql  ->  salidas/C01_entender.txt
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF
+== El SLI de la web, por tanda ==
+
+ETQ          SESIONES   LLAMADAS LLAMADAS_SEG   MS_P50   MS_P95
+---------- ---------- ---------- ------------ -------- --------
+C01_N1              1        104          5.1    192.5    200.2
+C01_N8              8        322          7.9   1055.3   1355.8
+
+2 rows selected.
+
+-- Lectura: con 8 veces más sesiones, ¿se atienden 8 veces más llamadas por segundo? ¿Qué le pasa a la latencia?
+   evidencia: docs/bitacora/lab7/evidencia/casos/20261207T151303Z_C01_entender.txt

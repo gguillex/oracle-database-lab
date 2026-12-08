@@ -1,0 +1,3 @@
+== EVIDENCIA alumno=E024 hora=2026-12-08T05:57:20Z origen=t6/C17_diagnosticar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-06T22:01:01 scn=7666455
+Falta el intervalo AWR: ejecuta antes  caso C17 provocar
