@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E024 hora=2026-12-08T16:21:38Z origen=t6/INC-612_romper
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-08T15:44:54 scn=7774013
+== INC-612 · romper · alumno E024 · semilla 24
+
+Session altered.
+
+Roto: «¿Olvidaste tu contraseña?» ya no responde como ayer.

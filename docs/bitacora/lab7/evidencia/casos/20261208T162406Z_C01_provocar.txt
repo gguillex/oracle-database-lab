@@ -1,5 +1,5 @@
-== Caso C01 ★ · Black Friday: más sesiones no es más rendimiento (cola de CPU y línea base)
->> 6.1/C01_pool-black-friday/provocar.sh  ->  salidas/C01_provocar.txt
+== EVIDENCIA alumno=E024 hora=2026-12-08T16:24:06Z origen=t6/C01_provocar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-08T15:44:54 scn=7774479
 
 ==================== Referencia: 1 sesión de la aplicación (lo normal de un martes) ====================
    carga C01_N1: 1 sesiones de la aplicación durante 20 s ...
@@ -10,4 +10,3 @@
    carga C01_N8 terminada
 
 -- Hecho. La web dice que «va lenta». Siguiente fase: caso C01 entender
-   evidencia: docs/bitacora/lab7/evidencia/casos/20261207T155743Z_C01_provocar.txt
