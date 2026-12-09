@@ -1,0 +1,9 @@
+== EVIDENCIA alumno=E024 hora=2026-12-08T16:20:47Z origen=t6/INC-611_verificar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-08T15:44:54 scn=7773896
+== INC-611 · verificar · alumno E024 · semilla 24
+
+Session altered.
+
+OK    Incidente INC-611 roto para E024 (semilla 24) el 2026-12-08 16:20 · listado de Ciudad1372 / COM13
+OK    Clientes estimados en Ciudad1372 / COM13: 50 (reales 60)
+OK    Existe la extensión (CIUDAD, COMUNIDAD) con estadísticas

@@ -1,0 +1,59 @@
+== EVIDENCIA alumno=E024 hora=2026-12-08T16:19:19Z origen=incidentes/INC-608_arreglo
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-08T15:44:54 scn=7773056
+
+Session altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Explained.
+
+
+PLAN_TABLE_OUTPUT
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+Plan hash value: 1767728868
+
+-------------------------------------------------------------------------
+| Id  | Operation			     | Name		| Rows	|
+-------------------------------------------------------------------------
+|   0 | SELECT STATEMENT		     |			|     1 |
+|   1 |  SORT AGGREGATE 		     |			|     1 |
+|   2 |   TABLE ACCESS BY INDEX ROWID BATCHED| PEDIDO		| 20000 |
+|   3 |    INDEX RANGE SCAN		     | IX_T6_PED_ESTADO | 20000 |
+-------------------------------------------------------------------------
+
+10 rows selected.
+
+
+Session altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+COLUMN_NAME  NUM_DISTINCT HISTOGRAM
+------------ ------------ ---------------
+ESTADO			4 FREQUENCY
+
+1 row selected.
+
+
+METHOD_OPT						     PUBLISH
+------------------------------------------------------------ --------
+FOR ALL COLUMNS SIZE 1 FOR COLUMNS ESTADO SIZE 254	     TRUE
+
+1 row selected.
+

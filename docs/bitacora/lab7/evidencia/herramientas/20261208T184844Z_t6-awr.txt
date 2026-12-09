@@ -1,0 +1,11 @@
+== EVIDENCIA alumno=E024 hora=2026-12-08T18:48:44Z origen=t6/awr
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-08T15:44:54 scn=7783886
+
+SQL_ID         PLAN_HASH       EJEC        SEG    MS_EJEC  GETS_EJEC TEXTO
+------------- ---------- ---------- ---------- ---------- ---------- ----------------------------------------
+7q4b6ny8gt1nt          0          2        8.3    4142.02    1568290 DECLARE fin TIMESTAMP := SYSTIMESTAMP +
+53mx77snb43uw 2982358210      28860        4.2        .15         92 SELECT /*+ t6_cp_v2 */ COUNT(*), SUM(IMP
+b881wb311grva          0      28830         .6        .02          1 INSERT INTO T6.APP_LOG (ETQ, MS) VALUES
+da6s01wtszxjx          0          1         .3     263.88      18511 DECLARE s NUMBER; BEGIN s := DBMS_WORKLO
+2pkpuk0vd342z 2243849280          1         .1      54.84          6 insert into wrh$_mvparameter (dbid, per_
+fhf8upax5cxsz          0          3         .1      23.04       1996 BEGIN sys.dbms_auto_report_internal.i_sa
