@@ -1,0 +1,15 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T17:59:49Z origen=t8/C11_entender
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T12:14:18 scn=8874058
+
+==================== C11 · entender · tres taquillas venden a la vez ====================
+  0,2  V1  | SQL> EXEC DBMS_APPLICATION_INFO.SET_MODULE('L8-C11', 'taquilla 1')
+  0,3  V1  | Elapsed: 00:00:00.00
+  0,7  V2  | SQL> EXEC DBMS_APPLICATION_INFO.SET_MODULE('L8-C11', 'taquilla 2')
+  1,1  V3  | SQL> EXEC DBMS_APPLICATION_INFO.SET_MODULE('L8-C11', 'taquilla 3')
+  3,1  DBA | ACTION           EVENT
+  3,1  DBA | taquilla 1       PL/SQL lock timer
+  3,1  DBA | taquilla 2       enq: TX - row lock contention
+  3,1  DBA | taquilla 3       enq: TX - row lock contention
+  3,3  V2  | Elapsed: 00:00:02.57
+  6,3  V3  | Elapsed: 00:00:05.11
+  9,3       -- Cada taquilla espera a la anterior: 0 s, unos 3 s y unos 6 s. Con cien taquillas, una cola de minutos
