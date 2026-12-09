@@ -18,19 +18,15 @@ CÓMO SE RELLENA (léelo y borra este comentario si quieres; el script de evalua
   dices para qué lo usaste y adjuntas aquí el código y el prompt LITERAL.
 -->
 
-No he usado IA.
 
 ## Entrada 1
-- **Herramienta:** 
+- **Herramienta:** Claude (Claude Code), como tutor
 - **Prompt (literal, copiado tal cual):**
 ```text
-
+vamos a hacer este laboratorio paso a paso. Quiero que me vayas dando todos los pasos a seguir para poder hacer el laboratorio al completo y subirlo a mi repositorio en github.
 ```
-- **Código recibido (el fragmento, o la ruta del archivo donde está):**
-```sql
-
-```
-- **Dónde lo usé (parte, script o pregunta):** 
-- **Propósito (para qué lo necesitaba):** 
-- **Qué hace (con mis palabras; línea a línea si es SQL corto):** 
-- **Evidencia de ejecución (archivo de docs/bitacora/lab8/evidencia con mi cabecera):** 
+- **Código recibido (el fragmento, o la ruta del archivo donde está):** no aplica (las órdenes que me indicó son las de la guía del Lab 8 y del kit scripts/t8; no recibí SQL ni scripts propios)
+- **Dónde lo usé (parte, script o pregunta):** Partes A a E del laboratorio: orden de los pasos, arranque del contenedor oralab-26ai cuando instalar.sh dio FALLO, creación del Issue #23 y revisión del estado de mi repositorio (rama, commits, .gitignore y esta declaración)
+- **Propósito (para qué lo necesitaba):** tener una guía paso a paso del laboratorio y resolver los problemas que me iban saliendo sin perder tiempo, entendiendo qué hace cada orden antes de ejecutarla
+- **Qué hace (con mis palabras; línea a línea si es SQL corto):** me resume los pasos de la guía en orden, me explica qué hace cada orden del kit (caso8, t8, incidente8) y cómo leer sus salidas, y revisa mi repositorio en modo lectura para avisarme de errores. Los commits, la ejecución de los casos y las respuestas los hago yo
+- **Evidencia de ejecución (archivo de docs/bitacora/lab8/evidencia con mi cabecera):** no aplica
