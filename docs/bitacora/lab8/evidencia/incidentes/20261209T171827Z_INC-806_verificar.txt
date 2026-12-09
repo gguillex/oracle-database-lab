@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T17:18:27Z origen=t8/INC-806_verificar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T12:14:18 scn=8870732
+== INC-806 · verificar · alumno E024 · semilla 24
+OK    Incidente INC-806 roto para E024 (semilla 24) el 2026-12-09 12:22 · cuenta 424
+   Tres ingresos de 100 sobre 1000 en la cuenta 424: saldo 1300 (debe ser 1300)
+OK    saldo de la cuenta 424 tras tres ingresos simultáneos de 100 (1300)

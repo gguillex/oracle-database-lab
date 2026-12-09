@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T17:44:47Z origen=t8/INC-808_verificar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T12:14:18 scn=8872988
+== INC-808 · verificar · alumno E024 · semilla 24
+OK    Incidente INC-808 roto para E024 (semilla 24) el 2026-12-09 17:13 · segmento vetado PREMIUM
+OK    clientes de la campaña (con segmento y no vetado) (1200)
+OK    la lista de vetados sigue teniendo su NULL (no se arregla borrando datos) (1)
