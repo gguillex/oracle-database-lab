@@ -2,8 +2,6 @@ He leído la política de uso de IA de la asignatura.
 
 # Declaración de uso de IA · Lab 7 · E024
 
-> **Nota:** el texto del prompt se ha resumido para que la entrada sea breve; no es una transcripción literal.
-
 ## Entrada 1
 
 - **Herramienta:** Claude Code.
