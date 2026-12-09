@@ -1,0 +1,10 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T12:09:30Z origen=t8/C01_provocar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T11:28:20 scn=7854306
+
+==================== C01 · provocar · una sesión abandonada con una fila bloqueada y tres que esperan ====================
+  2,2       -- S1 (pantalla de Ana): UPDATE de la cuenta 1 sin COMMIT; el usuario se va a comer
+  5,3       -- S2 (transferencia 1): UPDATE de la misma cuenta 1, con COMMIT
+  6,4       -- S3 (transferencia 2): UPDATE de la misma cuenta 1, con COMMIT
+  7,5       -- S4 (transferencia 3): UPDATE de la misma cuenta 1, con COMMIT
+ 10,7       -- Estado: 3 sesiones esperando un bloqueo de fila (enq: TX)
+ 10,7       -- Siguiente fase: caso8 C01 entender

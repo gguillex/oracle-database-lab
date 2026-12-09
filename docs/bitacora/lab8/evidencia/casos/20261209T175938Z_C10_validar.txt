@@ -1,0 +1,5 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T17:59:38Z origen=t8/C10_validar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T12:14:18 scn=8874023
+
+==================== C10 · validar · los dos médicos piden salir a la vez, con el procedimiento corregido ====================
+OK    médicos de guardia tras las dos peticiones (1)

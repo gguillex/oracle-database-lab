@@ -2,3 +2,8 @@ config/.env
 backups/
 scripts/t6/salidas/
 *.ora
+scripts/t8/salidas/
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursor/

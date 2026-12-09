@@ -1,0 +1,10 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T12:10:52Z origen=t8/C14_validar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T11:28:20 scn=7854911
+
+==================== C14 · validar · el informe READ ONLY con el ingreso de 500 € a la vez ====================
+OK    el informe empieza con SET TRANSACTION READ ONLY (SET TRANSACTION READ ONLY;)
+  3,2  R   | SQL> SELECT 'DIFERENCIA=' || (SUM(saldo) - :t1) AS cuadre FROM cuenta;
+  3,2  R   | DIFERENCIA=0
+OK    diferencia entre las dos sumas del informe (0)
+OK    el ingreso de 500 € quedó confirmado (saldo de la cuenta 1) (1500)
+OK    sesiones esperando un bloqueo (0)

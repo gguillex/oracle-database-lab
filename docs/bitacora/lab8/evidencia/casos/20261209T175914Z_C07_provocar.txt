@@ -1,0 +1,33 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T17:59:14Z origen=t8/C07_provocar
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T12:14:18 scn=8873819
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> DROP TABLE IF EXISTS u8.l8_vetado PURGE;
+
+Table dropped.
+
+SYS@FREE> CREATE TABLE u8.l8_vetado (segmento VARCHAR2(10));
+
+Table created.
+
+SYS@FREE> INSERT INTO u8.l8_vetado VALUES ('PREMIUM');
+
+1 row created.
+
+SYS@FREE> INSERT INTO u8.l8_vetado VALUES (NULL);
+
+1 row created.
+
+SYS@FREE> COMMIT;
+
+Commit complete.
+
+SYS@FREE> CREATE OR REPLACE VIEW u8.l8_campana AS
+  2    SELECT id_cliente, nombre FROM u8.cliente WHERE segmento NOT IN (SELECT segmento FROM u8.l8_vetado);
+
+View created.
+
+SYS@FREE> Disconnected from Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free

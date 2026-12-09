@@ -1,0 +1,5 @@
+== EVIDENCIA alumno=E024 hora=2026-12-09T12:22:39Z origen=t8/INC-806_romper
+== EVIDENCIA contenedor=babd017e3ab1 dbid=1509902213 arranque=2026-12-09T12:14:18 scn=8860636
+== INC-806 · romper · alumno E024 · semilla 24
+Tres ingresos de 100 sobre 1000 en la cuenta 424: saldo 1100 (debe ser 1300)
+Roto: el procedimiento U8.INGRESAR está en producción y la cuenta 424 no cuadra.
